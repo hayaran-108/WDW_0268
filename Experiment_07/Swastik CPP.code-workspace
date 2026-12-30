@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../Swastik CPP"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Swastik CPP"
+	}
+}
